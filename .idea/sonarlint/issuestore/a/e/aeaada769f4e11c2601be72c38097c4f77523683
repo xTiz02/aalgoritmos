@@ -1,0 +1,5 @@
+
+u	java:S135"YReduce the total number of break and continue statements in this loop to use at most one.(Î”™Ò8Ãÿ¯Ææ1
+G	java:S106"+Replace this use of System.out by a logger.(›¶İ8Êÿ¯Ææ1
+t
+java:S3776"RRefactor this method to reduce its Cognitive Complexity from 55 to the 15 allowed.(¨Ü±•üÿÿÿÿ8Ëÿ¯Ææ1

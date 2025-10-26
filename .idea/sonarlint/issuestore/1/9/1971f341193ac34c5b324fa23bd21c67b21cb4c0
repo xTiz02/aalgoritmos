@@ -1,0 +1,23 @@
+
+l
+java:S1192 "JDefine a constant instead of duplicating this literal " segundos" 3 times.(±ÓÕçıÿÿÿÿ8Å¢œÅæ1
+a
+java:S2259"DA "NullPointerException" could be thrown; "array3" is nullable here.(•Òå8ÕÖ¡Åæ1
+L	java:S106
+"+Replace this use of System.out by a logger.(©©Îèúÿÿÿÿ8éËŸÅæ1
+L	java:S106"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8êËŸÅæ1
+F	java:S106"+Replace this use of System.out by a logger.(ˆÁÉ78ìËŸÅæ1
+L	java:S106"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8äÖ¡Åæ1
+G	java:S106"+Replace this use of System.out by a logger.(£ğş—8çÖ¡Åæ1
+L	java:S106"+Replace this use of System.out by a logger.(ªÓ¼áşÿÿÿÿ8’‡¤Åæ1
+K
+java:S1905")Remove this unnecessary cast to "double".(ÿîõ«ûÿÿÿÿ8û¢œÅæ1
+L	java:S106 "+Replace this use of System.out by a logger.(±ÓÕçıÿÿÿÿ8˜‡¤Åæ1
+K
+java:S19050")Remove this unnecessary cast to "double".(ÿîõ«ûÿÿÿÿ8‚£œÅæ1
+G	java:S1061"+Replace this use of System.out by a logger.(‡‹ í8œ‡¤Åæ1
+K
+java:S1905=")Remove this unnecessary cast to "double".(ÿîõ«ûÿÿÿÿ8„£œÅæ1
+L	java:S106>"+Replace this use of System.out by a logger.(±ÓÕçıÿÿÿÿ8‡¤Åæ1
+C
+java:S1168C"&Return an empty array instead of null.(¥¹ï8…£œÅæ1

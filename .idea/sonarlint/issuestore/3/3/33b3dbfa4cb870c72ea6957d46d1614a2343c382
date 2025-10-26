@@ -1,0 +1,11 @@
+
+}
+java:S1854"5Remove this useless assignment to local variable "x".(ö¦€–ÿÿÿÿÿ8åƒÛÀæ1J$3fc31db4-9518-4d06-9b8e-5f74331bba59
+m	java:S106
+"+Replace this use of System.out by a logger.(¸‹”½8æƒÛÀæ1J$3c035ae9-46ec-4246-947e-ace7e28cff25
+r	java:S106"+Replace this use of System.out by a logger.(ç„«Êÿÿÿÿÿ8çƒÛÀæ1J$5cd12229-4eed-4f45-b649-5ef156324edd
+~	java:S125"<This block of commented-out lines of code should be removed.(»ˆ¾‰8çƒÛÀæ1J$68ce9ff2-741f-4b1a-8f48-8246d449c889
+n
+java:S1481"&Remove this unused "x" local variable.(ö¦€–ÿÿÿÿÿ8çƒÛÀæ1J$7acbfd81-83b0-42cc-a415-d4a95bcc44f3
+~	java:S125"<This block of commented-out lines of code should be removed.(±İÊ²8èƒÛÀæ1J$029d55a2-5e6d-4676-954e-83e958a06c33
+m	java:S106@"+Replace this use of System.out by a logger.(ÃªˆÖ8•“ıÀæ1J$f2dc7e62-40de-45f6-bbb0-30b28b0f89cb

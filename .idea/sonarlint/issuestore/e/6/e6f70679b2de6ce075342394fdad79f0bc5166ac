@@ -1,0 +1,9 @@
+
+¿
+java:S1130	"}Remove the declaration of thrown exception 'java.lang.CloneNotSupportedException', as it cannot be thrown from method's body.(ÂôP8­çéÓò1J$2a6a8afb-c504-4d18-8e97-6c3900f28bd5
+m	java:S106"+Replace this use of System.out by a logger.(™÷ïÔ8±çéÓò1J$d8b5d28c-f2e7-4efb-95be-1cc4864e8905
+k	java:S108")Either remove or fill this block of code.(å¥‡8ŠŒôÓò1J$0034349f-fa1e-4f9f-a5c2-9477cb424f52
+u
+java:S1128"3Remove this unused import 'ejercicios.util.Alumno'.(ÿãŞ8¶çéÓò1J$603071a6-00cc-42e9-a156-8ed7a8fc732c
+s
+java:S1128"+Remove this unused import 'java.util.List'.(Õë±Äøÿÿÿÿ8¶çéÓò1J$4e6a8e72-77a5-4276-82f2-aead5e0a6391
